@@ -8,10 +8,17 @@
 <body>
     <h1>
         <?php
-            $greeting = "Hello";
-            echo "$greeting World" . "</br>";
-            echo $greeting . " " . "World";
+            $book = "Hyperfocus";
+            $hasRead = true;
+
+            if($hasRead){
+                $message = "You have read $book";
+            }else{
+                $message = "You did not read $book";
+            }
         ?>
+
+        <h1><?= $message ?></h1>
     </h1>
 </body>
 </html>
