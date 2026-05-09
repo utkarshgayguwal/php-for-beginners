@@ -9,14 +9,23 @@
     <h1>
         <?php
             $books = [
-                "HyperFocus", "Make Time", "Ikigai",
+                [
+                    'name' => "HyperFocus",
+                    'author' => "Himanshu Gayguwal",
+                    'purchaseUrl' => "www.example1.com"
+                ],
+                [
+                    'name' => "You Can't Hurt Me",
+                    'author' => "David Goggins",
+                    'purchaseUrl' => "www.example2.com"
+                ]
             ];
         ?>
 
         <h2>Recommended Books:</h2>
         <ul>
             <?php foreach ($books as $book): ?>
-                <li><?= $book ?></li>
+                <li><a href="<?= $book['purchaseUrl'] ?>"><?= $book['name'] ?></a></li>
             <?php endforeach ?>
         </ul>
     </h1>
