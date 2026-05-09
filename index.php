@@ -18,13 +18,29 @@
                     'name' => "You Can't Hurt Me",
                     'author' => "David Goggins",
                     'purchaseUrl' => "www.example2.com"
+                ],
+                [
+                    'name' => "Never Give Up",
+                    'author' => "David Goggins",
+                    'purchaseUrl' => "www.example2.com"
                 ]
             ];
+
+            function filterByAuthor(array $books,string $author){
+                $filterBooks = [];
+                foreach ($books as $book){
+                    if($book['author'] === $author){
+                        $filterBooks[] = $book; 
+                    }
+                }
+                // var_dump($filterBooks);
+                return $filterBooks;
+            }
         ?>
 
         <h2>Recommended Books:</h2>
         <ul>
-            <?php foreach ($books as $book): ?>
+            <?php foreach (filterByAuthor($books, "David Goggins") as $book): ?>
                 <li><a href="<?= $book['purchaseUrl'] ?>"><?= $book['name'] ?></a></li>
             <?php endforeach ?>
         </ul>
