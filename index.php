@@ -7,7 +7,11 @@
 </head>
 <body>
     <h1>
-        <?= "Welcome to the Hell" ?>
+        <?php
+            $greeting = "Hello";
+            echo "$greeting World" . "</br>";
+            echo $greeting . " " . "World";
+        ?>
     </h1>
 </body>
 </html>
