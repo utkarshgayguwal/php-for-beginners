@@ -8,17 +8,17 @@
 <body>
     <h1>
         <?php
-            $book = "Hyperfocus";
-            $hasRead = true;
-
-            if($hasRead){
-                $message = "You have read $book";
-            }else{
-                $message = "You did not read $book";
-            }
+            $books = [
+                "HyperFocus", "Make Time", "Ikigai",
+            ];
         ?>
 
-        <h1><?= $message ?></h1>
+        <h2>Recommended Books:</h2>
+        <ul>
+            <?php foreach ($books as $book): ?>
+                <li><?= $book ?></li>
+            <?php endforeach ?>
+        </ul>
     </h1>
 </body>
 </html>
